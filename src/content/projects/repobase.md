@@ -1,12 +1,12 @@
 ---
 id: "proj-1"
 title: "RepoBase"
-description: "A repository and metadata management platform demonstrating full-stack engineering, secure authentication, index queries, and microservice containers."
+description: "Premium developer workspace SPA for repository management with a Command Palette (⌘K), deterministic cryptographic color identities, and <14ms Django Ninja API."
 coverImage: ""
-tags: ["Django", "MySQL", "MongoDB", "Docker", "REST APIs"]
+tags: ["Django 5", "Django Ninja", "PostgreSQL", "Vanilla JS", "SPA", "Docker"]
 category: "fullstack"
 repoUrl: "https://github.com/thrilokmanjunath/RepoBase"
-liveUrl: ""
+liveUrl: "https://repo-base-iota.vercel.app"
 featured: true
 date: "2025-11-20"
 challenge: "Designing a unified search query pipeline capable of fetching and merging structured MySQL metadata alongside unstructured MongoDB repository logs efficiently."

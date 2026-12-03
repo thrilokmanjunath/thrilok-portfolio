@@ -6,7 +6,7 @@ coverImage: ""
 tags: ["PyTorch", "Python", "Conformal Prediction", "AI Safety", "Bootstrap CIs", "LLMs"]
 category: "research"
 repoUrl: "https://github.com/thrilokmanjunath/SyntheticSilence2.0"
-liveUrl: ""
+liveUrl: "https://syntheticsilence20-rho.vercel.app"
 featured: true
 date: "2026-10-30"
 challenge: "Determining whether representation-space density provides a robust, construction-invariant signal for hallucination detection across synthetic versus real-world claim manifolds."

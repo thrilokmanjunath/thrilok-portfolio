@@ -1,9 +1,9 @@
 ---
 id: "proj-toothcare"
 title: "ToothCare"
-description: "An intelligent 3D Dental Digital Twin & AI Treatment Planner built with SwiftUI, SceneKit, and NLP."
+description: "3D Dental Digital Twin & Clinical AI Treatment Planner with 60–120 FPS PBR rendering and <8.5ms on-device NLP processing."
 coverImage: ""
-tags: ["Swift", "SwiftUI", "SceneKit", "NLP", "Digital Twin"]
+tags: ["Swift 5.9", "SwiftUI", "SceneKit", "USDZ", "NLP", "iOS 17+"]
 category: "fullstack"
 repoUrl: "https://github.com/thrilokmanjunath/ToothCare"
 liveUrl: ""
