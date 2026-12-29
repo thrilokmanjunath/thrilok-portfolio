@@ -1,7 +1,7 @@
 ---
 id: "proj-wifi-csi-har"
 title: "Wi-Fi CSI-Based HAR (Study of Published Work)"
-description: "A study copy of Andrii Zhuravchak's published Wi-Fi activity recognition project, updated to run with current library versions."
+description: "A study copy of Andrii Zhuravchak's published Wi-Fi activity recognition project, with updated dependencies and a user manual."
 coverImage: ""
 tags: ["Deep Learning", "PyTorch", "LSTM", "Machine Learning", "Study"]
 category: "ai-ml"
